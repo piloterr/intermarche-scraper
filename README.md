@@ -8,15 +8,15 @@
 
 The **Piloterr Intermarché Scraper API** lets you extract public data from Intermarché as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Intermarché Product API** — Get an Intermarché product sheet for a store (shop_id).
-- **Intermarché Search API** — Search Intermarché products for a store (shop_id).
+- **Intermarché Product API** — Read one Intermarché product for a chosen store.
+- **Intermarché Search API** — Search Intermarché groceries for one store.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Intermarché Product API](#intermarché-product-api) | `/v2/intermarche/product` | 3 | Get an Intermarché product sheet for a store (shop_id). Try an EAN or product URL with shop_id=11301. 3 credits per call. |
-| [Intermarché Search API](#intermarché-search-api) | `/v2/intermarche/search` | 3 | Search Intermarché products for a store (shop_id). Try query=lait and shop_id=11301. 3 credits per call. |
+| [Intermarché Product API](#intermarché-product-api) | `/v2/intermarche/product` | 3 | Read one Intermarché product for a chosen store. Pass an EAN or a product URL plus the shop id. |
+| [Intermarché Search API](#intermarché-search-api) | `/v2/intermarche/search` | 3 | Search Intermarché groceries for one store. Pass a keyword and the shop id from the store finder, then page the aisle. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Intermarché Product API
 
-Get an Intermarché product sheet for a store (shop_id). Try an EAN or product URL with shop_id=11301. 3 credits per call.
+Read one Intermarché product for a chosen store. Pass an EAN or a product URL plus the shop id.
 
 `GET | POST https://api.piloterr.com/v2/intermarche/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -191,7 +191,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Intermarché Search API
 
-Search Intermarché products for a store (shop_id). Try query=lait and shop_id=11301. 3 credits per call.
+Search Intermarché groceries for one store. Pass a keyword and the shop id from the store finder, then page the aisle.
 
 `GET | POST https://api.piloterr.com/v2/intermarche/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -426,9 +426,9 @@ Use Piloterr from your own language with a typed client:
 - [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
 - [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
 - [Action Scraper API](https://github.com/piloterr/action-scraper)
+- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
+- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
 - [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
-- [Alibaba Scraper API](https://github.com/piloterr/alibaba-scraper)
-- [AliExpress Scraper API](https://github.com/piloterr/aliexpress-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
