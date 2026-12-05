@@ -183,7 +183,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `currency` | string |  |
 | `in_stock` | boolean |  |
 | `packaging` | string |  |
-| `was_price` | object |  |
+| `was_price` | null |  |
 | `nutriscore` | string |  |
 | `unit_price` | number |  |
 | `description` | string |  |
