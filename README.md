@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Intermarché Product API](#intermarché-product-api) | `/v2/intermarche/product` | 3 | Read one Intermarché product for a chosen store. Pass an EAN or a product URL plus the shop id. |
-| [Intermarché Search API](#intermarché-search-api) | `/v2/intermarche/search` | 3 | Search Intermarché groceries for one store. Pass a keyword and the shop id from the store finder, then page the aisle. |
+| [Intermarché Product API](#intermarché-product-api) | `/v2/intermarche/product` | 300 | Read one Intermarché product for a chosen store. Pass an EAN or a product URL plus the shop id. |
+| [Intermarché Search API](#intermarché-search-api) | `/v2/intermarche/search` | 300 | Search Intermarché groceries for one store. Pass a keyword and the shop id from the store finder, then page the aisle. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Intermarché product for a chosen store. Pass an EAN or a product URL plus the shop id.
 
-`GET | POST https://api.piloterr.com/v2/intermarche/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/intermarche/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -193,7 +193,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Intermarché groceries for one store. Pass a keyword and the shop id from the store finder, then page the aisle.
 
-`GET | POST https://api.piloterr.com/v2/intermarche/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/intermarche/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -391,7 +391,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/intermarche/product` **3**, `/v2/intermarche/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/intermarche/product` **300**, `/v2/intermarche/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Intermarché API return?
 
